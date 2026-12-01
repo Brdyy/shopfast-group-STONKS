@@ -1,4 +1,4 @@
-# Erasure runbook — request DSAR-2026-014 (Camille Rousseau)
+# Erasure runbook — request DSAR-2026-014 (customer 10423/11233)
 
 **Deadline:** 1 January 2027 (one month from receipt, 1 Dec 2026; respond earlier where possible)  
 **Owner of the decision:** ShopFast Data Owner (to appoint)   **DPO informed on:** 1 Dec 2026 (recorded for this exercise)   **Executed by (custodian):** ShopFast DBA, role `shopfast_admin` — executed 1 Dec 2026, 08:01 UTC
@@ -19,9 +19,9 @@ Source CSV verification found exactly 2 matching customer rows with same email, 
 | raw.support_tickets | Two free-text tickets for 10423 | DELETE (no documented dispute hold) | — | 2 deleted |
 | raw.marketing_campaign_export | Campaign copy associated with 10423 | DELETE; ensure campaign-provider suppression/deletion | Withdrawal/erasure; stop direct marketing | 1 deleted (only one account was in the export); downstream tools to check by email |
 | analytics.customers / analytics.orders | Customer dimension and order facts derived from raw | DELETE customer rows; set orders customer_id NULL | Derived personal data in scope; financial aggregates kept only if genuinely anonymous | 2 customer rows deleted, 9 orders unlinked |
-| dbt DuckDB file | dim_customers, fct_orders rebuilt from raw | Rebuild (`dbt build`) after raw erasure | — | Rebuild required, outside PostgreSQL |
-| CSV files, exports, OpenRefine projects | Source CSVs in kit, CTP2/3 exports, local projects | DELETE/sanitise both rows in working copies; remove from Git history or rewrite artifacts; notify recipients | Copies remain personal data; a business repository is not a lawful retention exception | Inventory review required outside this kit |
-| Backups and logs | Encrypted backups, application/security logs, mail/campaign tools | Expire from rolling backups (35 days); restrict until expiry and reapply erasure on restore; purge operational logs on schedule; search mail/vendor copies | Technical immutability / defined security retention only | Not executable from SQL |
+| dbt DuckDB file | dim_customers, fct_orders rebuilt from raw | Hors environnement TP — à faire en production (responsable : DPO / Ops) : rebuild (`dbt build`) after raw erasure | — | Hors environnement TP — à faire en production (responsable : DPO / Ops) |
+| CSV files, exports, OpenRefine projects | Source CSVs in kit, CTP2/3 exports, local projects | Hors environnement TP — à faire en production (responsable : DPO / Ops) : sanitise working copies, remove from Git history or rewrite artifacts, and notify recipients | Copies remain personal data; a business repository is not a lawful retention exception | Hors environnement TP — à faire en production (responsable : DPO / Ops) |
+| Backups and logs | Encrypted backups, application/security logs, mail/campaign tools | Hors environnement TP — à faire en production (responsable : DPO / Ops) : expire rolling backups after 35 days, restrict until expiry and reapply erasure on restore; purge operational logs on schedule; search mail/vendor copies | Technical immutability / defined security retention only | Hors environnement TP — à faire en production (responsable : DPO / Ops) |
 
 **Lineage checked:** the CTP3 dbt lineage includes `dim_customers` (customer-level churn model) and `fct_orders` (order/revenue facts). Downstream exposures are the Sales dashboard, the Finance monthly revenue report and the churn-prediction model. Refresh/rebuild and owner notification are required. The CM2 input was only a blank inventory template, so this inventory is based on the ShopFast kit files and the CTP3 lineage.
 
@@ -46,10 +46,10 @@ The script is idempotent: a rerun finds 0 matching accounts and changes nothing.
 - Counts match the inventory: 2 accounts, 2 tickets, 9 orders, 9 payments.
 - Post-check: `SELECT count(*) FROM analytics.customers WHERE customer_id IN (10423, 11233);` → expected **0** (output appended to `erase_10423_output.txt`).
 - Retained orders/payments are still present for accounting, with no customer link.
-- Still to do outside this database: rebuild dbt/DuckDB, re-scan retained free text with Presidio, check vendor, email and export copies, and run the erasure again on any backup restore.
+- Hors environnement TP — à faire en production (responsable : DPO / Ops) : rebuild dbt/DuckDB, re-scan retained free text with Presidio, check vendor, email and export copies, and run the erasure again on any backup restore.
 
 ## 5. Answer to the customer (five lines)
-Bonjour Camille, nous avons supprimé le 1er décembre 2026 vos deux comptes ShopFast, vos deux tickets de support et votre présence dans nos listes marketing, et plus aucun message promotionnel ne vous sera envoyé.  
+Bonjour Madame, nous avons supprimé le 1er décembre 2026 vos deux comptes ShopFast, vos deux tickets de support et votre présence dans nos listes marketing, et plus aucun message promotionnel ne vous sera envoyé.  
 Nous conservons uniquement les informations strictement nécessaires de vos 9 commandes et paiements pour respecter nos obligations comptables (10 ans), avec un accès restreint et sans lien avec votre identité.  
 Nos sauvegardes chiffrées ne peuvent pas être modifiées une par une : les copies restantes seront effacées automatiquement sous 35 jours au plus, et la suppression serait appliquée de nouveau en cas de restauration.  
 Nous avons aussi demandé la suppression des copies chez nos prestataires et dans nos exports internes ; nos journaux de sécurité suivent leur durée de conservation habituelle.  

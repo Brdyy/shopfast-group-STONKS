@@ -1,5 +1,10 @@
--- Camille Rousseau DSAR-2026-014. Run as shopfast_admin after raw + analytics loads.
+-- Run with: docker exec -i shopfast-db psql -U shopfast_admin -d shopfast -v target_email='<email provided outside the repo>' < erase_10423.sql
 -- Transactional and rerunnable. Audit contains aggregate counts and a keyed opaque token only.
+\if :{?target_email}
+\else
+  \echo 'target_email missing'
+  \quit
+\endif
 BEGIN;
 CREATE SCHEMA IF NOT EXISTS governance;
 CREATE TABLE IF NOT EXISTS governance.erasure_log (
@@ -14,10 +19,10 @@ REVOKE ALL ON SCHEMA governance FROM PUBLIC;
 REVOKE ALL ON governance.erasure_log FROM PUBLIC;
 CREATE TEMP TABLE IF NOT EXISTS erase_target_customers(customer_id text PRIMARY KEY) ON COMMIT DROP;
 TRUNCATE erase_target_customers;
--- Exact identity marker from the verified request. Finds both records sharing Camille's email.
+-- Exact identity marker supplied outside the repository; selects matching account records.
 INSERT INTO erase_target_customers
 SELECT DISTINCT customer_id FROM raw.customers
-WHERE lower(trim(email)) = 'camille.rousseau@orange.fr';
+WHERE lower(trim(email)) = :'target_email';
 DO $$ BEGIN
   IF (SELECT count(*) FROM erase_target_customers) NOT IN (0, 2) THEN
     RAISE EXCEPTION 'Expected exactly two matching customer accounts; aborting';
@@ -31,7 +36,7 @@ WHERE customer_id IN (SELECT customer_id FROM erase_target_customers);
 -- Remove marketing copies keyed to either account or the verified email.
 WITH d AS (DELETE FROM raw.marketing_campaign_export
  WHERE customer_id IN (SELECT customer_id FROM erase_target_customers)
-    OR lower(trim(email)) = 'camille.rousseau@orange.fr' RETURNING 1)
+    OR lower(trim(email)) = :'target_email' RETURNING 1)
 INSERT INTO governance.erasure_log(request_token, action, affected_rows)
 SELECT 'DSAR-2026-014', 'marketing_copy_deleted', count(*) FROM d;
 
@@ -70,9 +75,9 @@ SELECT 'DSAR-2026-014', 'customer_accounts_deleted', count(*) FROM d;
 
 -- Verifications: all direct data/linkage must be gone; retained rows are intentionally unlinked.
 DO $$ BEGIN
- IF EXISTS (SELECT 1 FROM raw.customers WHERE lower(trim(email))='camille.rousseau@orange.fr') THEN RAISE EXCEPTION 'Customer account remains'; END IF;
+ IF EXISTS (SELECT 1 FROM raw.customers WHERE customer_id IN ('10423','11233')) THEN RAISE EXCEPTION 'Customer account remains'; END IF;
  IF EXISTS (SELECT 1 FROM raw.support_tickets WHERE customer_id IN ('10423','11233')) THEN RAISE EXCEPTION 'Support ticket remains'; END IF;
- IF EXISTS (SELECT 1 FROM raw.marketing_campaign_export WHERE lower(trim(email))='camille.rousseau@orange.fr' OR customer_id IN ('10423','11233')) THEN RAISE EXCEPTION 'Marketing row remains'; END IF;
+ IF EXISTS (SELECT 1 FROM raw.marketing_campaign_export WHERE customer_id IN ('10423','11233')) THEN RAISE EXCEPTION 'Marketing row remains'; END IF;
  IF EXISTS (SELECT 1 FROM raw.orders WHERE customer_id IN ('10423','11233')) THEN RAISE EXCEPTION 'Order remains linked to account'; END IF;
 END $$;
 SELECT action, affected_rows, executed_at FROM governance.erasure_log

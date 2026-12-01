@@ -15,6 +15,8 @@ Dans une deuxième fenêtre PowerShell, depuis `ctp\ctp4\bradly` (au besoin, fer
 ```powershell
 docker exec -i shopfast-db psql -U shopfast_admin -d shopfast < .\00_setup_analytics.sql
 docker exec -i shopfast-db psql -U shopfast_admin -d shopfast < .\rbac.sql
+$env:TARGET_EMAIL = Read-Host "Adresse fournie hors du dépôt"
+docker exec -i shopfast-db psql -U shopfast_admin -d shopfast -v "target_email=$env:TARGET_EMAIL" < .\erase_10423.sql
 python .\test_access.py
 ```
 
@@ -40,4 +42,4 @@ git commit -m "Submit CTP4 privacy and access controls"
 git push
 ```
 
-**Attention :** les identifiants PostgreSQL du kit et la clé HMAC sont destinés à l’exercice local seulement. Ne commitez pas une vraie clé. Exécuter `erase_10423.sql` uniquement sur une base d’exercice réinitialisable, après validation juridique des durées de conservation. Le SQL d’effacement n’a pas été appliqué dans cet environnement.
+**Attention :** les identifiants PostgreSQL du kit et la clé HMAC sont destinés à l’exercice local seulement. Ne commitez pas une vraie clé. Exécuter `erase_10423.sql` uniquement sur une base d’exercice réinitialisable, après validation juridique des durées de conservation. Le SQL d’effacement a été exécuté avec COMMIT le 2026-12-01 08:01:54 UTC (voir erase_10423_output.txt). Note : une version précédente (commit b7b5fca) contenait l’e-mail de la cliente ; il a été retiré au commit suivant.

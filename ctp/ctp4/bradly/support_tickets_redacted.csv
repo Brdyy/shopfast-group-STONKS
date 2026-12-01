@@ -27,10 +27,10 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30026,2026-06-09T05:34,chat,Cancel my order,Please send the invoice for order 701395 to my work address <REDACTED> instead.,VIP customer - gold tier.
 30027,2026-04-15T17:24,phone,Delete my account,Please send the invoice for order 704266 to my work address <REDACTED> instead.,"Customer born <REDACTED>, verified identity."
 30028,2026-06-03T10:53,email,Change delivery address,"Refund for 703077 please, to my account <REDACTED>. Name on the account: <REDACTED>.","Called back, resolved."
-30029,2026-03-22T00:16,email,Invoice request,"I moved. New address: 2, boulevard de Diallo, 44933 Royer. Please update order 704144.",VIP customer - gold tier.
+30029,2026-03-22T00:16,email,Invoice request,I moved. New address: <REDACTED>. Please update order 704144.,VIP customer - gold tier.
 30030,2026-06-21T22:22,chat,Change delivery address,"Hello, my order 700524 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
 30031,2026-03-18T12:53,chat,Cancel my order,The discount code SUMMER10 does not work.,
-30032,2026-09-20T15:20,chat,Cancel my order,"I moved. New address: 56, rue Marin, 01199 <REDACTED>. Please update order 703877.",VIP customer - gold tier.
+30032,2026-09-20T15:20,chat,Cancel my order,I moved. New address: <REDACTED>. Please update order 703877.,VIP customer - gold tier.
 30033,2026-08-25T13:25,phone,Wrong size,"Great service, thank you!","Called back, resolved."
 30034,2026-10-03T17:08,email,Cancel my order,Please send the invoice for order 703096 to my work address <REDACTED> instead.,"Called back, resolved."
 30035,2026-05-22T13:42,chat,Payment declined,Can I change the delivery slot for 700212?,"Customer angry, escalate."
@@ -42,7 +42,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30041,2026-06-15T15:09,email,Refund request,Can I change the delivery slot for 703359?,"Customer angry, escalate."
 30042,2026-08-21T01:10,phone,Damaged item,"Refund for 703293 please, to my account <REDACTED>. Name on the account: <REDACTED>.","Customer angry, escalate."
 30043,2026-06-05T01:22,phone,Change delivery address,The discount code SUMMER10 does not work.,
-30044,2026-10-17T16:34,phone,Account access problem,"I moved. New address: 36, chemin Lemoine, 90237 Coulon. Please update order 702257.","Customer born <REDACTED>, verified identity."
+30044,2026-10-17T16:34,phone,Account access problem,I moved. New address: <REDACTED>. Please update order 702257.,"Customer born <REDACTED>, verified identity."
 30045,2026-10-14T20:01,chat,Payment declined,"Hello, my order 703155 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30046,2026-10-04T19:25,email,Damaged item,"Great service, thank you!",
 30047,2026-01-12T13:52,chat,Payment declined,"Great service, thank you!","Customer angry, escalate."
@@ -57,7 +57,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30056,2026-05-29T13:28,phone,Change delivery address,Please send the invoice for order 703874 to my work address <REDACTED> instead.,"Called back, resolved."
 30057,2026-10-04T13:05,phone,Delete my account,"Hello, my order 701642 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer angry, escalate."
 30058,2026-01-28T22:17,email,Invoice request,Your app logs me out every time I open it.,"Customer angry, escalate."
-30059,2026-05-12T09:51,chat,Invoice request,"I moved. New address: 417, <REDACTED>, <REDACTED>. Please update order 702060.","Customer angry, escalate."
+30059,2026-05-12T09:51,chat,Invoice request,I moved. New address: <REDACTED>. Please update order 702060.,"Customer angry, escalate."
 30060,2026-03-05T17:58,email,Invoice request,"I want to return order 703399, wrong size.",
 30061,2026-10-29T17:44,phone,Delete my account,"Hello, my order 700108 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30062,2026-06-20T21:31,email,Account access problem,"Hello, my order 702825 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",VIP customer - gold tier.
@@ -71,7 +71,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30070,2026-10-17T03:23,email,Payment declined,Please send the invoice for order 703119 to my work address <REDACTED> instead.,VIP customer - gold tier.
 30071,2026-04-10T13:28,phone,Cancel my order,"Great service, thank you!","Called back, resolved."
 30072,2026-03-31T09:14,phone,Invoice request,"I want to return order 702294, wrong size.","Called back, resolved."
-30073,2026-05-08T08:47,phone,Delete my account,"I moved. New address: 29, rue de Chevalier, 37187 Denis-la-Forêt. Please update order 704359.",
+30073,2026-05-08T08:47,phone,Delete my account,I moved. New address: <REDACTED>. Please update order 704359.,
 30074,2026-10-21T00:59,phone,Payment declined,The discount code SUMMER10 does not work.,VIP customer - gold tier.
 30075,2026-02-28T20:54,chat,Wrong size,Please send the invoice for order 703140 to my work address <REDACTED> instead.,VIP customer - gold tier.
 30076,2026-02-23T18:56,email,Payment declined,"Refund for 702148 please, to my account <REDACTED>. Name on the account: <REDACTED>.","Customer born <REDACTED>, verified identity."
@@ -80,7 +80,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30079,2026-09-27T10:27,phone,Damaged item,"Refund for 703459 please, to my account <REDACTED>. Name on the account: <REDACTED>.","Customer born <REDACTED>, verified identity."
 30080,2026-03-03T20:30,email,Delete my account,The discount code SUMMER10 does not work.,
 30081,2026-08-18T01:33,phone,Account access problem,"I want to return order 700169, wrong size.","Customer angry, escalate."
-30082,2026-09-10T14:52,chat,Refund request,"I moved. New address: rue Isabelle <REDACTED>, 61596 <REDACTED>. Please update order 701518.","Called back, resolved."
+30082,2026-09-10T14:52,chat,Refund request,I moved. New address: <REDACTED>. Please update order 701518.,"Called back, resolved."
 30083,2026-06-15T13:14,chat,Payment declined,"I want to return order 704132, wrong size.",
 30084,2026-07-05T01:30,chat,Delete my account,Please send the invoice for order 705007 to my work address <REDACTED> instead.,VIP customer - gold tier.
 30085,2026-02-09T00:15,email,Damaged item,The discount code SUMMER10 does not work.,
@@ -93,8 +93,8 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30092,2026-11-01T13:53,chat,Account access problem,Please send the invoice for order 703242 to my work address <REDACTED> instead.,"Called back, resolved."
 30093,2026-10-11T07:12,chat,Account access problem,"Order 700901: the item arrived damaged, box was crushed.","Called back, resolved."
 30094,2026-01-30T09:31,email,Delete my account,Please send the invoice for order 701727 to my work address <REDACTED> instead.,"Customer born <REDACTED>, verified identity."
-30095,2026-07-18T01:49,email,Delete my account,"I moved. New address: boulevard de Dupont, 13316 <REDACTED>. Please update order 704881.",VIP customer - gold tier.
-30096,2026-03-21T05:30,phone,Damaged item,"I moved. New address: 847, boulevard <REDACTED>, 47798 Gomes. Please update order 701263.","Called back, resolved."
+30095,2026-07-18T01:49,email,Delete my account,I moved. New address: <REDACTED>. Please update order 704881.,VIP customer - gold tier.
+30096,2026-03-21T05:30,phone,Damaged item,I moved. New address: <REDACTED>. Please update order 701263.,"Called back, resolved."
 30097,2026-09-17T23:16,chat,Wrong size,Please send the invoice for order 701560 to my work address <REDACTED> instead.,
 30098,2026-04-11T04:04,email,Where is my order?,Your app logs me out every time I open it.,VIP customer - gold tier.
 30099,2026-03-18T06:49,chat,Damaged item,"Refund for 703623 please, to my account <REDACTED>. Name on the account: <REDACTED>.",VIP customer - gold tier.
@@ -106,24 +106,24 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30105,2026-06-15T22:09,chat,Delete my account,"Hello, my order 700926 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer angry, escalate."
 30106,2026-08-24T01:42,email,Change delivery address,"Refund for 704265 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
 30107,2026-07-28T08:16,email,Account access problem,Can I change the delivery slot for 700977?,"Customer angry, escalate."
-30108,2026-08-18T23:01,phone,Invoice request,"I moved. New address: 76, rue de Hamon, 42925 <REDACTED>. Please update order 701778.","Customer born <REDACTED>, verified identity."
+30108,2026-08-18T23:01,phone,Invoice request,I moved. New address: <REDACTED>. Please update order 701778.,"Customer born <REDACTED>, verified identity."
 30109,2026-07-22T14:30,phone,Payment declined,"Refund for 704277 please, to my account <REDACTED>. Name on the account: <REDACTED>.","Customer born <REDACTED>, verified identity."
 30110,2026-08-31T05:41,phone,Cancel my order,"Refund for 701229 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
 30111,2026-01-21T03:16,phone,Account access problem,Please send the invoice for order 702848 to my work address <REDACTED> instead.,"Customer born <REDACTED>, verified identity."
-30112,2026-06-08T13:16,email,Invoice request,"I moved. New address: 20, chemin <REDACTED>, 97141 Sauvage. Please update order 704845.",
+30112,2026-06-08T13:16,email,Invoice request,I moved. New address: <REDACTED>. Please update order 704845.,
 30113,2026-07-11T01:18,email,Delete my account,"I want to return order 704478, wrong size.","Customer born <REDACTED>, verified identity."
 30114,2026-03-18T01:48,phone,Payment declined,Please send the invoice for order 702194 to my work address <REDACTED> instead.,VIP customer - gold tier.
 30115,2026-09-17T02:46,phone,Refund request,"Hello, my order 704143 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30116,2026-10-08T21:57,chat,Payment declined,My card <REDACTED> was charged twice for 702747!,VIP customer - gold tier.
 30117,2026-07-11T09:52,phone,Invoice request,My card <REDACTED> was charged twice for 704066!,
-30118,2026-05-28T06:09,chat,Account access problem,"I moved. New address: 78, rue de Bernard, 81932 Durand. Please update order 700115.","Called back, resolved."
+30118,2026-05-28T06:09,chat,Account access problem,I moved. New address: <REDACTED>. Please update order 700115.,"Called back, resolved."
 30119,2026-06-08T18:24,email,Change delivery address,"Hello, my order 704450 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30120,2026-06-29T06:46,phone,Change delivery address,"Hello, my order 703906 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",VIP customer - gold tier.
 30121,2026-10-30T19:09,phone,Invoice request,Your app logs me out every time I open it.,VIP customer - gold tier.
 30122,2026-09-28T16:20,phone,Change delivery address,Your app logs me out every time I open it.,VIP customer - gold tier.
 30123,2026-02-28T05:46,email,Cancel my order,The discount code SUMMER10 does not work.,"Customer angry, escalate."
 30124,2026-10-10T21:02,email,Invoice request,My card <REDACTED> was charged twice for 702824!,"Customer angry, escalate."
-30125,2026-06-26T13:24,email,Where is my order?,"I moved. New address: 60, avenue de Rey, 77596 RoussetBourg. Please update order 701976.",VIP customer - gold tier.
+30125,2026-06-26T13:24,email,Where is my order?,I moved. New address: <REDACTED>. Please update order 701976.,VIP customer - gold tier.
 30126,2026-06-09T00:19,phone,Delete my account,"Refund for 701363 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
 30127,2026-09-22T13:53,email,Payment declined,"Hello, my order 703264 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",VIP customer - gold tier.
 30128,2026-06-04T19:32,phone,Invoice request,The discount code SUMMER10 does not work.,"Called back, resolved."
@@ -141,7 +141,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30140,2026-09-30T17:07,email,Invoice request,"Hello, my order 702047 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",VIP customer - gold tier.
 30141,2026-07-20T15:49,chat,Cancel my order,"Refund for 701690 please, to my account <REDACTED>. Name on the account: Raymonde Laurent.",
 30142,2026-01-11T13:23,phone,Invoice request,"Order 700731: the item arrived damaged, box was crushed.","Called back, resolved."
-30143,2026-06-08T00:29,chat,Cancel my order,"I moved. New address: 27, avenue de Cousin, 77299 <REDACTED>. Please update order 701057.",
+30143,2026-06-08T00:29,chat,Cancel my order,I moved. New address: <REDACTED>. Please update order 701057.,
 30144,2026-11-03T02:57,phone,Change delivery address,"Hello, my order 701162 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
 30145,2026-10-13T21:02,chat,Payment declined,My card <REDACTED> was charged twice for 701535!,"Customer born <REDACTED>, verified identity."
 30146,2026-09-11T07:46,chat,Refund request,"Refund for 701472 please, to my account <REDACTED>. Name on the account: <REDACTED>.",VIP customer - gold tier.
@@ -155,7 +155,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30154,2026-05-25T14:09,phone,Payment declined,"Hello, my order 705152 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
 30155,2026-03-16T18:27,phone,Change delivery address,Can I change the delivery slot for 701567?,"Customer born <REDACTED>, verified identity."
 30156,2026-01-09T18:34,email,Delete my account,"Hello, my order 703810 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
-30157,2026-06-15T21:56,email,Where is my order?,"I moved. New address: 802, chemin Maillet, 70995 <REDACTED>. Please update order 701121.","Customer angry, escalate."
+30157,2026-06-15T21:56,email,Where is my order?,I moved. New address: <REDACTED>. Please update order 701121.,"Customer angry, escalate."
 30158,2026-05-28T15:20,chat,Payment declined,"Hello, my order 700373 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer angry, escalate."
 30159,2026-05-01T19:48,email,Damaged item,Can I change the delivery slot for 700266?,"Called back, resolved."
 30160,2026-10-31T21:46,chat,Cancel my order,Your app logs me out every time I open it.,VIP customer - gold tier.
@@ -174,7 +174,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30173,2026-08-05T10:53,chat,Refund request,Please send the invoice for order 701968 to my work address <REDACTED> instead.,"Customer born <REDACTED>, verified identity."
 30174,2026-07-20T02:34,email,Refund request,Your app logs me out every time I open it.,
 30175,2026-06-01T06:35,chat,Wrong size,My card <REDACTED> was charged twice for 701644!,"Customer angry, escalate."
-30176,2026-02-27T05:30,email,Account access problem,"I moved. New address: boulevard <REDACTED>, 27274 <REDACTED>. Please update order 703301.",
+30176,2026-02-27T05:30,email,Account access problem,I moved. New address: <REDACTED>. Please update order 703301.,
 30177,2026-06-14T18:04,chat,Where is my order?,"Hello, my order 702370 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
 30178,2026-01-29T22:39,chat,Refund request,"Refund for 701842 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
 30179,2026-05-19T09:52,chat,Payment declined,"Refund for 702422 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
@@ -195,14 +195,14 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30194,2026-11-01T21:23,phone,Account access problem,"I want to return order 702645, wrong size.",
 30195,2026-04-18T13:28,chat,Payment declined,"Great service, thank you!","Customer angry, escalate."
 30196,2026-01-23T22:54,phone,Cancel my order,"Hello, my order 704442 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
-30197,2026-08-29T05:56,email,Change delivery address,"I moved. New address: 56, chemin Chartier, 60786 Saint Élisabethdan. Please update order 700286.","Called back, resolved."
+30197,2026-08-29T05:56,email,Change delivery address,I moved. New address: <REDACTED>. Please update order 700286.,"Called back, resolved."
 30198,2026-07-02T10:33,chat,Refund request,"Great service, thank you!","Customer born <REDACTED>, verified identity."
 30199,2026-08-09T00:10,phone,Change delivery address,Can I change the delivery slot for 703911?,
 30200,2026-06-25T16:58,chat,Payment declined,"Hello, my order 702151 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30201,2026-02-15T23:22,chat,Account access problem,"Hello, my order 704307 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer angry, escalate."
 30202,2026-11-02T20:33,chat,Invoice request,"Great service, thank you!",
 30203,2026-03-14T00:53,email,Invoice request,"Hello, my order 703252 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer born <REDACTED>, verified identity."
-30204,2026-08-20T17:42,email,Invoice request,"I moved. New address: chemin <REDACTED>, 73884 François-sur-Weiss. Please update order 702291.","Customer born <REDACTED>, verified identity."
+30204,2026-08-20T17:42,email,Invoice request,I moved. New address: <REDACTED>. Please update order 702291.,"Customer born <REDACTED>, verified identity."
 30205,2026-04-27T07:23,chat,Wrong size,"Hello, my order 703991 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30206,2026-05-17T00:56,chat,Damaged item,"Hello, my order 701906 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer born <REDACTED>, verified identity."
 30207,2026-04-22T14:43,email,Refund request,My card <REDACTED> was charged twice for 700333!,VIP customer - gold tier.
@@ -210,34 +210,34 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30209,2026-03-01T03:48,chat,Change delivery address,"Hello, my order 704094 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer born <REDACTED>, verified identity."
 30210,2026-04-28T15:33,chat,Delete my account,"I want to return order 704507, wrong size.","Customer angry, escalate."
 30211,2026-01-21T05:08,phone,Wrong size,"Hello, my order 701262 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
-30212,2026-08-23T14:12,phone,Delete my account,"I moved. New address: 96, rue <REDACTED>, 15397 <REDACTED>. Please update order 703387.",VIP customer - gold tier.
+30212,2026-08-23T14:12,phone,Delete my account,I moved. New address: <REDACTED>. Please update order 703387.,VIP customer - gold tier.
 30213,2026-02-03T11:58,chat,Change delivery address,"Refund for 704094 please, to my account <REDACTED>. Name on the account: <REDACTED> Pottier.","Customer born <REDACTED>, verified identity."
 30214,2026-05-02T23:22,chat,Invoice request,"Refund for 701348 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
 30215,2026-04-06T12:24,phone,Cancel my order,Please send the invoice for order 702536 to my work address <REDACTED> instead.,
 30216,2026-03-25T10:57,phone,Wrong size,The discount code SUMMER10 does not work.,"Called back, resolved."
 30217,2026-10-21T05:36,phone,Delete my account,"Hello, my order 700752 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30218,2026-10-23T15:26,email,Refund request,"Hello, my order 704591 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
-30219,2026-08-22T20:03,email,Payment declined,"I moved. New address: 631, chemin Gillet, 73854 <REDACTED>. Please update order 700334.","Customer angry, escalate."
+30219,2026-08-22T20:03,email,Payment declined,I moved. New address: <REDACTED>. Please update order 700334.,"Customer angry, escalate."
 30220,2026-08-29T06:38,chat,Cancel my order,"Hello, my order 704059 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30221,2026-07-15T12:07,phone,Account access problem,Please send the invoice for order 702073 to my work address <REDACTED> instead.,VIP customer - gold tier.
 30222,2026-01-22T17:36,chat,Change delivery address,Can I change the delivery slot for 703688?,
 30223,2026-02-10T13:34,chat,Account access problem,"Refund for 701147 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
-30224,2026-02-13T13:35,phone,Change delivery address,"I moved. New address: 736, chemin <REDACTED>, 17632 <REDACTED>. Please update order 703653.","Customer angry, escalate."
+30224,2026-02-13T13:35,phone,Change delivery address,I moved. New address: <REDACTED>. Please update order 703653.,"Customer angry, escalate."
 30225,2026-10-09T04:35,chat,Change delivery address,Can I change the delivery slot for 704180?,
-30226,2026-07-11T20:21,phone,Invoice request,"I moved. New address: rue Élise Jacques, 40248 Vasseur. Please update order 704975.",
+30226,2026-07-11T20:21,phone,Invoice request,I moved. New address: <REDACTED>. Please update order 704975.,
 30227,2026-08-10T12:12,chat,Payment declined,Can I change the delivery slot for 701239?,
 30228,2026-06-30T16:25,chat,Refund request,Can I change the delivery slot for 704331?,VIP customer - gold tier.
 30229,2026-10-16T02:53,chat,Refund request,"Hello, my order 702413 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",VIP customer - gold tier.
-30230,2026-11-01T21:19,chat,Change delivery address,"I moved. New address: 52, <REDACTED>, 40416 LagardeBourg. Please update order 702124.","Customer born <REDACTED>, verified identity."
+30230,2026-11-01T21:19,chat,Change delivery address,I moved. New address: <REDACTED>. Please update order 702124.,"Customer born <REDACTED>, verified identity."
 30231,2026-10-19T00:43,email,Delete my account,"Hello, my order 700959 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
 30232,2026-10-05T15:34,phone,Change delivery address,My card <REDACTED> was charged twice for 703591!,
 30233,2026-05-11T13:23,email,Wrong size,"Hello, my order 700084 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer angry, escalate."
-30234,2026-08-30T04:45,email,Refund request,"I moved. New address: 873, avenue <REDACTED>, 20947 Peron. Please update order 701647.","Customer angry, escalate."
+30234,2026-08-30T04:45,email,Refund request,I moved. New address: <REDACTED>. Please update order 701647.,"Customer angry, escalate."
 30235,2026-11-05T07:59,chat,Invoice request,Your app logs me out every time I open it.,"Called back, resolved."
 30236,2026-01-23T07:13,phone,Cancel my order,Please send the invoice for order 702459 to my work address <REDACTED> instead.,
 30237,2026-10-27T02:21,email,Cancel my order,Please send the invoice for order 702336 to my work address <REDACTED> instead.,"Customer angry, escalate."
 30238,2026-01-27T01:45,email,Where is my order?,"Refund for 700929 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
-30239,2026-02-02T19:40,chat,Where is my order?,"I moved. New address: 3, avenue <REDACTED>, <REDACTED>. Please update order 700308.",VIP customer - gold tier.
+30239,2026-02-02T19:40,chat,Where is my order?,I moved. New address: <REDACTED>. Please update order 700308.,VIP customer - gold tier.
 30240,2026-09-12T12:57,email,Account access problem,"I want to return order 702510, wrong size.","Called back, resolved."
 30241,2026-10-02T19:28,email,Invoice request,"Hello, my order 702642 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer born <REDACTED>, verified identity."
 30242,2026-07-24T11:25,phone,Where is my order?,Please send the invoice for order 702795 to my work address <REDACTED> instead.,"Customer born <REDACTED>, verified identity."
@@ -261,7 +261,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30260,2026-05-27T12:50,email,Account access problem,"Hello, my order 703290 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30261,2026-07-21T00:37,email,Damaged item,"Hello, my order 701432 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer angry, escalate."
 30262,2026-01-21T13:10,chat,Cancel my order,The discount code SUMMER10 does not work.,"Customer angry, escalate."
-30263,2026-06-08T02:32,chat,Payment declined,"I moved. New address: 75, rue Éléonore Petitjean, 36389 Bonnin. Please update order 702341.",VIP customer - gold tier.
+30263,2026-06-08T02:32,chat,Payment declined,I moved. New address: <REDACTED>. Please update order 702341.,VIP customer - gold tier.
 30264,2026-07-27T06:52,phone,Refund request,"Refund for 705107 please, to my account <REDACTED>. Name on the account: <REDACTED>.","Called back, resolved."
 30265,2026-02-02T03:01,phone,Cancel my order,Please send the invoice for order 701697 to my work address <REDACTED> instead.,
 30266,2026-01-07T11:41,phone,Invoice request,Please send the invoice for order 703072 to my work address <REDACTED> instead.,"Called back, resolved."
@@ -270,10 +270,10 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30269,2026-04-29T16:32,email,Wrong size,"Hello, my order 705187 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30270,2026-09-01T23:32,phone,Where is my order?,Please send the invoice for order 701256 to my work address <REDACTED> instead.,
 30271,2026-04-19T16:53,phone,Wrong size,"Refund for 702087 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
-30272,2026-07-18T22:55,chat,Damaged item,"I moved. New address: 31, boulevard <REDACTED>, 90411 Bègue-les-Bains. Please update order 702518.","Customer born <REDACTED>, verified identity."
+30272,2026-07-18T22:55,chat,Damaged item,I moved. New address: <REDACTED>. Please update order 702518.,"Customer born <REDACTED>, verified identity."
 30273,2026-07-26T09:23,chat,Payment declined,My card <REDACTED> was charged twice for 703947!,
 30274,2026-01-13T11:44,phone,Invoice request,Can I change the delivery slot for 704017?,VIP customer - gold tier.
-30275,2026-05-29T17:35,phone,Account access problem,"I moved. New address: 87, rue <REDACTED>, 95300 Sainte Monique. Please update order 701043.","Customer angry, escalate."
+30275,2026-05-29T17:35,phone,Account access problem,I moved. New address: <REDACTED>. Please update order 701043.,"Customer angry, escalate."
 30276,2026-02-01T20:00,chat,Change delivery address,Please send the invoice for order 703124 to my work address <REDACTED> instead.,"Customer born <REDACTED>, verified identity."
 30277,2026-07-19T09:54,phone,Account access problem,Can I change the delivery slot for 700662?,"Customer angry, escalate."
 30278,2026-06-26T06:45,phone,Delete my account,My card <REDACTED> was charged twice for 700945!,"Customer born <REDACTED>, verified identity."
@@ -290,7 +290,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30289,2026-02-01T12:44,chat,Wrong size,"I want to return order 701129, wrong size.",
 30290,2026-02-17T01:03,chat,Refund request,"Hello, my order 704715 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer angry, escalate."
 30291,2026-10-25T15:10,chat,Invoice request,"Hello, my order 700213 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
-30292,2026-04-04T12:02,chat,Damaged item,"I moved. New address: 3, avenue <REDACTED>, 08198 Reynaud. Please update order 702646.","Customer angry, escalate."
+30292,2026-04-04T12:02,chat,Damaged item,I moved. New address: <REDACTED>. Please update order 702646.,"Customer angry, escalate."
 30293,2026-04-30T09:40,chat,Invoice request,The discount code SUMMER10 does not work.,
 30294,2026-07-14T01:55,phone,Wrong size,My card <REDACTED> was charged twice for 703969!,"Called back, resolved."
 30295,2026-04-10T11:34,phone,Wrong size,"Hello, my order 700522 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer born <REDACTED>, verified identity."
@@ -302,7 +302,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30301,2026-03-20T18:27,chat,Where is my order?,"Order 704180: the item arrived damaged, box was crushed.","Customer born <REDACTED>, verified identity."
 30302,2026-06-17T14:21,email,Change delivery address,Please send the invoice for order 705112 to my work address <REDACTED> instead.,VIP customer - gold tier.
 30303,2026-06-28T05:14,phone,Wrong size,"Hello, my order 704452 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",VIP customer - gold tier.
-30304,2026-04-19T15:20,email,Account access problem,"I moved. New address: 2, chemin de Allain, 55252 MoulinVille. Please update order 700261.",
+30304,2026-04-19T15:20,email,Account access problem,I moved. New address: <REDACTED>. Please update order 700261.,
 30305,2026-09-08T19:59,chat,Account access problem,"Hello, my order 702810 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30306,2026-09-30T23:32,phone,Refund request,"Hello, my order 704362 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30307,2026-06-19T21:35,phone,Payment declined,"Hello, my order 703873 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer born <REDACTED>, verified identity."
@@ -330,11 +330,11 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30329,2026-02-22T01:12,email,Where is my order?,Please send the invoice for order 702168 to my work address <REDACTED> instead.,"Customer born <REDACTED>, verified identity."
 30330,2026-09-17T20:55,chat,Account access problem,"Hello, my order 703571 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
 30331,2026-05-20T11:39,email,Cancel my order,Please send the invoice for order 703083 to my work address <REDACTED> instead.,"Customer angry, escalate."
-30332,2026-03-15T06:51,phone,Payment declined,"I moved. New address: avenue Camus, 38804 Giraud-sur-Guibert. Please update order 703484.","Called back, resolved."
+30332,2026-03-15T06:51,phone,Payment declined,I moved. New address: <REDACTED>. Please update order 703484.,"Called back, resolved."
 30333,2026-10-08T11:38,chat,Where is my order?,"Hello, my order 700852 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30334,2026-06-10T08:31,phone,Payment declined,My card <REDACTED> was charged twice for 704131!,"Called back, resolved."
 30335,2026-09-03T04:03,phone,Payment declined,"Hello, my order 700902 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
-30336,2026-05-03T06:30,email,Change delivery address,"I moved. New address: 81, avenue de Paris, 80768 TessierVille. Please update order 704182.","Customer angry, escalate."
+30336,2026-05-03T06:30,email,Change delivery address,I moved. New address: <REDACTED>. Please update order 704182.,"Customer angry, escalate."
 30337,2026-02-11T11:20,email,Account access problem,"Refund for 705050 please, to my account <REDACTED>. Name on the account: <REDACTED>.",VIP customer - gold tier.
 30338,2026-04-29T06:02,chat,Invoice request,Please send the invoice for order 702349 to my work address <REDACTED> instead.,
 30339,2026-09-16T11:44,phone,Cancel my order,Your app logs me out every time I open it.,"Customer angry, escalate."
@@ -350,16 +350,16 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30349,2026-03-28T20:55,chat,Account access problem,"Great service, thank you!",
 30350,2026-01-31T12:37,chat,Change delivery address,"Hello, my order 702427 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
 30351,2026-02-27T20:35,phone,Refund request,Please send the invoice for order 702765 to my work address <REDACTED> instead.,VIP customer - gold tier.
-30352,2026-08-13T16:24,phone,Account access problem,"I moved. New address: rue Rivière, 62756 JeanVille. Please update order 704751.","Customer angry, escalate."
+30352,2026-08-13T16:24,phone,Account access problem,I moved. New address: <REDACTED>. Please update order 704751.,"Customer angry, escalate."
 30353,2026-08-10T14:36,email,Refund request,"Hello, my order 703355 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",VIP customer - gold tier.
 30354,2026-05-25T06:55,email,Refund request,Can I change the delivery slot for 704279?,"Customer born <REDACTED>, verified identity."
 30355,2026-08-16T04:02,chat,Payment declined,"Hello, my order 702509 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",VIP customer - gold tier.
 30356,2026-09-03T20:07,email,Change delivery address,"I want to return order 700820, wrong size.","Customer born <REDACTED>, verified identity."
 30357,2026-07-01T06:10,chat,Change delivery address,Please send the invoice for order 704283 to my work address <REDACTED> instead.,
-30358,2026-10-27T06:23,chat,Refund request,"I moved. New address: 597, rue de Allain, 23493 Imbertnec. Please update order 701001.","Called back, resolved."
+30358,2026-10-27T06:23,chat,Refund request,I moved. New address: <REDACTED>. Please update order 701001.,"Called back, resolved."
 30359,2026-01-09T19:40,phone,Damaged item,"Hello, my order 703881 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
-30360,2026-08-14T07:09,phone,Where is my order?,"I moved. New address: 621, boulevard <REDACTED>, 51932 Sainte Frédérique. Please update order 703275.",
-30361,2026-01-05T19:25,phone,Damaged item,"I moved. New address: 971, boulevard de Delannoy, 83227 Delmas. Please update order 702125.",
+30360,2026-08-14T07:09,phone,Where is my order?,I moved. New address: <REDACTED>. Please update order 703275.,
+30361,2026-01-05T19:25,phone,Damaged item,I moved. New address: <REDACTED>. Please update order 702125.,
 30362,2026-04-13T05:01,chat,Where is my order?,Please send the invoice for order 701777 to my work address <REDACTED> instead.,
 30363,2026-08-12T01:28,email,Wrong size,"Hello, my order 700405 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",VIP customer - gold tier.
 30364,2026-10-05T22:58,email,Account access problem,"Great service, thank you!",VIP customer - gold tier.
@@ -372,7 +372,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30371,2026-03-17T09:56,chat,Damaged item,The discount code SUMMER10 does not work.,VIP customer - gold tier.
 30372,2026-05-31T07:34,email,Change delivery address,"Refund for 703753 please, to my account <REDACTED>. Name on the account: <REDACTED>.","Called back, resolved."
 30373,2026-09-24T08:35,phone,Cancel my order,Your app logs me out every time I open it.,VIP customer - gold tier.
-30374,2026-04-08T01:39,chat,Change delivery address,"I moved. New address: boulevard <REDACTED>, 23105 Cohenboeuf. Please update order 705128.","Customer angry, escalate."
+30374,2026-04-08T01:39,chat,Change delivery address,I moved. New address: <REDACTED>. Please update order 705128.,"Customer angry, escalate."
 30375,2026-04-19T03:12,email,Invoice request,Can I change the delivery slot for 700568?,"Called back, resolved."
 30376,2026-07-21T10:04,chat,Delete my account,"Hello, my order 703935 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30377,2026-01-21T14:17,phone,Payment declined,"Order 703435: the item arrived damaged, box was crushed.",
@@ -390,7 +390,7 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30389,2026-05-17T12:42,chat,Invoice request,"Refund for 701777 please, to my account <REDACTED>. Name on the account: <REDACTED>.",
 30390,2026-08-25T04:14,phone,Invoice request,"Hello, my order 704203 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
 30391,2026-07-05T15:33,phone,Invoice request,Please send the invoice for order 704028 to my work address <REDACTED> instead.,"Called back, resolved."
-30392,2026-10-05T12:57,phone,Damaged item,"I moved. New address: rue Bruneau, 26768 Fernandez. Please update order 703029.",VIP customer - gold tier.
+30392,2026-10-05T12:57,phone,Damaged item,I moved. New address: <REDACTED>. Please update order 703029.,VIP customer - gold tier.
 30393,2026-04-16T08:35,phone,Delete my account,"Great service, thank you!",
 30394,2026-06-04T11:45,chat,Damaged item,Please send the invoice for order 700365 to my work address <REDACTED> instead.,
 30395,2026-08-12T04:15,chat,Payment declined,"Order 704688: the item arrived damaged, box was crushed.","Customer angry, escalate."
@@ -399,10 +399,10 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30398,2026-08-09T11:49,chat,Where is my order?,"Hello, my order 703383 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Customer born <REDACTED>, verified identity."
 30399,2026-03-13T15:42,phone,Refund request,"Great service, thank you!",
 30400,2026-08-18T20:29,chat,Cancel my order,Please send the invoice for order 702123 to my work address <REDACTED> instead.,
-30401,2026-08-14T15:41,email,Change delivery address,"I moved. New address: 20, boulevard <REDACTED>, 46657 Briand. Please update order 701307.",VIP customer - gold tier.
+30401,2026-08-14T15:41,email,Change delivery address,I moved. New address: <REDACTED>. Please update order 701307.,VIP customer - gold tier.
 30402,2026-03-16T23:41,email,Account access problem,Your app logs me out every time I open it.,"Customer angry, escalate."
 30403,2026-09-21T18:22,phone,Account access problem,Your app logs me out every time I open it.,"Called back, resolved."
-30404,2026-06-12T07:40,email,Refund request,"I moved. New address: 4, rue Diane Cousin, 84646 <REDACTED>. Please update order 701657.","Customer angry, escalate."
+30404,2026-06-12T07:40,email,Refund request,I moved. New address: <REDACTED>. Please update order 701657.,"Customer angry, escalate."
 30405,2026-03-16T20:28,email,Payment declined,"Great service, thank you!","Customer angry, escalate."
 30406,2026-02-14T17:31,email,Damaged item,"Great service, thank you!","Customer angry, escalate."
 30407,2026-07-17T03:07,phone,Invoice request,Please send the invoice for order 704351 to my work address <REDACTED> instead.,"Called back, resolved."
@@ -420,4 +420,4 @@ ticket_id,created_at,channel,subject,message,agent_notes
 30419,2026-04-09T13:00,phone,Invoice request,"Hello, my order 700430 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>","Called back, resolved."
 30420,2026-07-30T16:10,chat,Refund request,"Hello, my order 702078 has not arrived. You can call me on <REDACTED> any time. Thanks, <REDACTED>",
 30421,2026-10-02T09:14,email,Delete my account,"Hello, I no longer want to use ShopFast. Please delete all my data. <REDACTED>, <REDACTED>, <REDACTED>",
-30422,2026-06-11T17:40,chat,Change delivery address,"Hi, please deliver order to 14 rue <REDACTED>, 69003 Lyon. <REDACTED>","Customer born <REDACTED>, verified identity."
+30422,2026-06-11T17:40,chat,Change delivery address,"Hi, please deliver order to <REDACTED>. <REDACTED>","Customer born <REDACTED>, verified identity."

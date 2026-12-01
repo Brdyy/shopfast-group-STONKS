@@ -1,4 +1,3 @@
-@"
 # Presidio precision check (20 findings per entity)
 
 1. **DATE_TIME**: 5/20 (25 %) are real PII (dates of birth); the other 15 are order IDs or phone, IBAN or card fragments. With 601 noisy alerts, DATE_TIME is excluded from automatic redaction: DOBs are handled by a contextual rule plus manual review.
@@ -28,4 +27,3 @@
 | 19 | No (order ID) | PII (first name) |
 | 20 | No (order ID) | PII (name) |
 | **Total** | **5/20 PII** | **18/20 PII** |
-"@ | Set-Content -Encoding UTF8 ctp\ctp4\bradly\precision_note.md
