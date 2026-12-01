@@ -13,10 +13,10 @@ python -m pip install -r requirements.txt
 Dans une deuxième fenêtre PowerShell, depuis `ctp\ctp4\bradly` (au besoin, fermez puis rouvrez la connexion si les vues/grants viennent d’être appliqués) :
 
 ```powershell
-docker exec -i shopfast-db psql -U shopfast_admin -d shopfast < .\00_setup_analytics.sql
-docker exec -i shopfast-db psql -U shopfast_admin -d shopfast < .\rbac.sql
-$env:TARGET_EMAIL = Read-Host "Adresse fournie hors du dépôt"
-docker exec -i shopfast-db psql -U shopfast_admin -d shopfast -v "target_email=$env:TARGET_EMAIL" < .\erase_10423.sql
+Get-Content .\00_setup_analytics.sql | docker exec -i shopfast-db psql -U shopfast_admin -d shopfast
+Get-Content .\rbac.sql | docker exec -i shopfast-db psql -U shopfast_admin -d shopfast
+ $ env:TARGET_EMAIL = Read-Host "Adresse fournie hors du dépôt"
+Get-Content .\erase_10423.sql | docker exec -i shopfast-db psql -U shopfast_admin -d shopfast -v "target_email= $ env:TARGET_EMAIL"
 python .\test_access.py
 ```
 
