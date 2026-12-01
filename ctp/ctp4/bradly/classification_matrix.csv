@@ -1,0 +1,17 @@
+﻿table,column,personal_data_Y_N,category_identifier_contact_demographic_financial_freetext_none,classification_public_internal_confidential_restricted,why,who_may_see_it_in_clear,masking_rule_for_others
+customers,customer_id,Y,identifier,restricted,Direct account identifier; joins to all customer activity.,"Custodian, support (case-scoped), privacy operations",Replace with salted pseudonym; no export of raw ID.
+customers,first_name,Y,identifier,confidential,Identifies a person directly in context.,"Support (case-scoped), privacy operations",Initial only for analytics; omit elsewhere.
+customers,last_name,Y,identifier,confidential,Identifies a person directly in context.,"Support (case-scoped), privacy operations",Omit or mask outside support.
+customers,email,Y,contact,restricted,Direct contact identifier and account credential/reachability risk.,"Support (case-scoped), marketing only for opted-in campaigns",Mask local part (c***@domain); do not expose to analysts.
+customers,phone,Y,contact,restricted,Direct contact identifier.,Support (case-scoped),Mask all but last 2 digits; do not expose to other roles.
+customers,birth_date,Y,demographic,restricted,Exact date of birth is highly identifying; quasi-identifier.,Privacy operations only when needed,Generalise to decade; suppress exact date.
+customers,address,Y,contact,restricted,Precise residential location.,Support only for active delivery issue,Omit or generalise to city; never expose to analytics.
+customers,city,Y,demographic,confidential,Location may identify when combined with other attributes.,Support; authorised aggregated analytics,Country/region only for broad analytics.
+customers,postal_code,Y,demographic,confidential,Fine-grained location; quasi-identifier combined with age/tier.,Support if needed for delivery,Generalise to department/country; suppress small groups.
+customers,country,Y,demographic,internal,Geographic data is personal when linked to account.,Support and analytics by approved purpose,Aggregate or retain country only.
+customers,marketing_consent,Y,none,confidential,Account-linked preference; controls lawful campaign use.,Marketing and privacy operations,Expose only as eligibility boolean; honour withdrawal promptly.
+customers,loyalty_tier,Y,demographic,internal,Account-linked behavioural/profile attribute.,Support and consented marketing as needed,Aggregate; omit in general exports.
+payments,card_last4,Y,financial,restricted,Payment-card fragment remains linkable payment data.,Payment operations / support for verification only,Mask to ****; never export for analytics.
+payments,amount,Y,financial,confidential,Purchase/payment amounts linked to orders identify spending behaviour.,"Finance, payment operations; analytics aggregated",Aggregate by period/cohort; suppress small groups.
+support_tickets,message,Y,freetext,restricted,"Unstructured text may contain names, contact, location, account details.",Assigned support agent and privacy team,Detect and redact direct identifiers before secondary use.
+support_tickets,agent_notes,Y,freetext,restricted,"Internal notes may contain identity, address, dates and sensitive context.",Assigned support agent and privacy team,Redact PII; tightly restrict and retain only as needed.
