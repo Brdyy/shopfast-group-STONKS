@@ -1,0 +1,8 @@
+kpi,definition_plain_words,formula_from_snapshots,target,owner_who_acts_when_red,value_W43,value_W48,status_RAG,red_action,action_owner,due_date,status_W43,status_W48
+Ownership coverage,Part des modèles recensés ayant un owner nommé.,models_with_owner / models_total,95%,Data Owner / Data Council,28.57%,100.00%,GREEN,,,,RED,GREEN
+Documentation coverage,Part des colonnes documentées dans le dictionnaire de données.,columns_documented / columns_total,90%,Data Steward,12.90%,87.10%,AMBER,,,,RED,AMBER
+PII protection,Part des colonnes PII masquées pour les analystes.,pii_columns_masked_for_analysts / pii_columns_total,100%,Privacy Lead / Custodian,0.00%,100.00%,GREEN,,,,RED,GREEN
+Quality test pass rate,Part des tests qualité qui passent.,quality_tests_passing / quality_tests_total,95%,Data Platform / Custodian,75.00%,86.36%,AMBER,,,,RED,AMBER
+Timeliness,Part des chargements Gold achevés dans le délai convenu.,gold_loads_on_time / gold_loads_total,95%,Data Platform / Custodian,60.00%,80.00%,RED,"Analyser les chargements en retard, corriger les causes racines et instaurer une alerte quotidienne avant 06:00.",Data Platform / Custodian,2026-12-11,RED,RED
+Access review,Part des grants ouverts revus au cours des 90 derniers jours.,access_grants_reviewed_last_90d / open_access_grants,90%,Security / Data Owner,14.29%,75.00%,RED,"Revoir les 8 grants ouverts, confirmer le besoin métier, révoquer les accès obsolètes et journaliser la revue.",Security / Data Owner,2026-12-08,RED,RED
+DSAR on time,Part des demandes DSAR clôturées sous 30 jours parmi celles reçues.,dsar_closed_within_30d / dsar_received,100%,Privacy Lead / DPO,0.00%,100.00%,GREEN,,,,RED,GREEN
